@@ -9,77 +9,106 @@ I build scalable, high-performance web applications that turn complex requiremen
 
 ---
 
-## 💫 About Me
+## 👋  About Me
 
-* 💻 Frontend Developer specialized in **React & modern web technologies**
-* 🛒 Built real-world apps (E-commerce, Task Manager, Blog CMS)
-* 🔐 Experienced in authentication, API integration, and state management
-* ⚡ Currently improving performance optimization & architecture design
+I’m a frontend developer specializing in React, Next.js, JavaScript, and TypeScript.
+
+I focus on:
+
+* Building reusable, maintainable component architectures
+* Translating product requirements into responsive interfaces
+* Integrating secure authentication and REST APIs
+* Improving application performance, accessibility, and developer experience
+* Delivering complete, production-ready features
+
+I’m currently strengthening my expertise in frontend architecture and preparing for mid-level frontend engineering roles.
 
 ---
 
 ## 🚀 Featured Projects
 
-### 🧠 TaskPilot
+### 🧠 TaskPilot — Task Management Platform
+A scalable task management application for organizing projects and tracking daily progress.
 
-Scalable React application with authentication, API integration, and structured state management
-🔗 https://task-management-tracker.vercel.app/
+Key capabilities
 
----
+* Authentication and protected routes
+* Task creation, updates, filtering, and status management
+* Structured state management
+* Responsive, accessible interface
+* REST API integration
 
-### 🛒 FreshCart
+Tech: React, JavaScript, API integration, state management
 
-Full shopping experience with cart, wishlist, orders, and protected routes
-🔗 https://freshcardecommerce.vercel.app/
+[![Live Demo](https://img.shields.io/badge/Live_Demo-4F46E5?style=for-the-badge)](https://task-management-tracker.vercel.app/)
 
----
+🛒 FreshCart — E-Commerce Platform
+A complete shopping experience that combines product discovery with an efficient checkout journey.
 
-### ✍️ Blogify
+Key capabilities
 
-SEO-friendly blog system with admin dashboard and content management
-🔗 https://blogify-write-your-thoughts.vercel.app/
+* Product browsing and filtering
+* Cart and wishlist management
+* Order and account flows
+* Protected routes and authentication
+* Responsive and mobile-first design
+Tech: React, JavaScript, REST APIs, state management
+
+[![Live Demo](https://img.shields.io/badge/Live_Demo-22C55E?style=for-the-badge)](https://freshcardecommerce.vercel.app/)
+
+✍️ Blogify — Content Management Platform
+A content-focused blogging platform with a structured publishing workflow and SEO-friendly experience.
+
+Key capabilities
+
+* Full CRUD for articles
+* Admin dashboard
+* Authentication and role-based access
+* Content and state management
+* Responsive, search-friendly presentation
+Tech: React, Next.js, JavaScript, API integration
+
+[![Live Demo](https://img.shields.io/badge/Live_Demo-F97316?style=for-the-badge)](https://blogify-write-your-thoughts.vercel.app/)
 
 ---
 
 ## 🛠️ Tech Stack
 
-![React](https://img.shields.io/badge/React-%2320232a.svg?style=flat\&logo=react\&logoColor=%2361DAFB)
-![Next.js](https://img.shields.io/badge/Next.js-black?style=flat\&logo=next.js\&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat\&logo=javascript\&logoColor=black)
-![TypeScript](https://img.shields.io/badge/TypeScript-007ACC?style=flat\&logo=typescript\&logoColor=white)
-![Bootstrap](https://img.shields.io/badge/Bootstrap-563D7C?style=flat\&logo=bootstrap\&logoColor=white)
-![TailwindCSS](https://img.shields.io/badge/TailwindCSS-38B2AC?style=flat\&logo=tailwind-css\&logoColor=white)
+Frontend
+
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB) ![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white) ![TailwindCSS](https://img.shields.io/badge/Tailwind-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white) ![Bootstrap](https://img.shields.io/badge/Bootstrap-563D7C?style=for-the-badge&logo=bootstrap&logoColor=white)
+
+Engineering
+
+* Component-driven development
+* Responsive and accessible UI
+* REST API integration
+* Authentication and authorization
+* State management
+* Performance optimization
+* Git and GitHub workflow
+
+---
+🎯 What I’m Working Towards 
+
+* Building cleaner, more scalable frontend architectures
+* Improving application performance and accessibility
+* Deepening my knowledge of Next.js and modern React patterns
+* Contributing to meaningful products within a collaborative engineering team
 
 ---
 
-## 📊 GitHub Activity
+### 📊 GitHub Statistics
 
 <div align="center">
-
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=AmalZeinhom&layout=compact&theme=tokyonight" width="40%">
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=AmalZeinhom&theme=tokyonight" width="40%">
-
+  <img src="https://github-readme-stats.vercel.app/api?username=AmalZeinhom&show_icons=true&theme=tokyonight&hide_border=true" height="170">
 </div>
 
 ---
 
-## 📈 Contribution Graph
+<div align="center">
+💬 Open to frontend opportunities, collaborations, and professional connections.
 
-![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=AmalZeinhom\&theme=tokyo-night)
+Let’s build useful, scalable, and impactful products.
 
----
-
-## 📫 Connect With Me
-
-[![Linkedin Badge](https://img.shields.io/badge/-Amal%20Hassan-blue?style=flat\&logo=Linkedin\&logoColor=white)](https://www.linkedin.com/in/amal-nasr-/)
-[![Gmail Badge](https://img.shields.io/badge/-amal.nasr.1421@gmail.com-c14438?style=flat\&logo=Gmail\&logoColor=white)](mailto:amal.nasr.1421@gmail.com)
-
----
-
-## 🧠 Current Focus
-
-* Improving React architecture & scalability
-* Writing cleaner and more maintainable code
-* Preparing for mid-level frontend roles
-
----
+</div>
