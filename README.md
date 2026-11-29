@@ -26,14 +26,14 @@ Scalable React application with authentication, API integration, and structured 
 
 ---
 
-### 🛒 E-Commerce Application
+### 🛒 FreshCart
 
 Full shopping experience with cart, wishlist, orders, and protected routes
 🔗 https://freshcardecommerce.vercel.app/
 
 ---
 
-### ✍️ Blogify Platform
+### ✍️ Blogify
 
 SEO-friendly blog system with admin dashboard and content management
 🔗 https://blogify-write-your-thoughts.vercel.app/
