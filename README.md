@@ -2,8 +2,9 @@
 
 <h1>Hi, I'm Amal 👋</h1>
 
-Frontend Developer focused on building scalable and user-friendly web applications.
+I build scalable, high-performance web applications that turn complex requirements into intuitive experiences.
 
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/amal-nasr-/) [![Gmail](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:amal.nasr.1421@gmail.com) [![Portfolio](https://img.shields.io/badge/Projects-181717?style=for-the-badge&logo=github&logoColor=white)](https://front-end-journey-beta.vercel.app/)
 </div>
 
 ---
